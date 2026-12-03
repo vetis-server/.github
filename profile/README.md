@@ -1,8 +1,8 @@
 # Vetis Server
 
-Vetis Server is a Rust-focused ecosystem for building lightweight, modular, and high-performance web services. The organization brings together a core HTTP server, runtime adapters, feature crates, and integration modules that can be combined to match the needs of a modern backend.
+Vetis Server is a Rust-focused ecosystem for building lightweight, modular, and high-performance web services. The organization brings together a core HTTP server, runtime adapters, feature crates, and integrations that help teams build practical services with clear boundaries.
 
-The projects here are designed to stay small, composable, and fast without sacrificing flexibility. Whether you need a minimal request server, static file serving, proxying, WebSocket support, scripting hooks, or observability and security integrations, Vetis offers a clean set of building blocks.
+The projects here are designed to stay small, composable, and fast without sacrificing flexibility. Whether you need a minimal request server, static file serving, proxying, WebSocket support, scripting, authentication, observability, caching, or redirection, the ecosystem provides focused modules that can be adopted independently.
 
 ## Core projects
 
@@ -21,6 +21,7 @@ The projects here are designed to stay small, composable, and fast without sacri
 ## Features and integrations
 
 - [vetis-auth](https://github.com/vetis-server/vetis-auth) — Authentication hooks and middleware for protecting Vetis services.
+- [vetis-cache](https://github.com/vetis-server/vetis-cache) — Cache hooks for storing and reusing Vetis responses and data.
 - [vetis-dns](https://github.com/vetis-server/vetis-dns) — DNS and host-resolution hooks for routing, upstream discovery, and network integration.
 - [vetis-encode](https://github.com/vetis-server/vetis-encode) — Content-encoding and compression hooks for efficient response delivery.
 - [vetis-static](https://github.com/vetis-server/vetis-static) — Static file serving with caching and multi-runtime support.
@@ -29,6 +30,7 @@ The projects here are designed to stay small, composable, and fast without sacri
 - [vetis-matchers](https://github.com/vetis-server/vetis-matchers) — Request and response matchers for flexible route and response logic.
 - [vetis-otel](https://github.com/vetis-server/vetis-otel) — OpenTelemetry integration for traces, metrics, and observability.
 - [vetis-proxy](https://github.com/vetis-server/vetis-proxy) — HTTP proxy support for forwarding requests to upstream services.
+- [vetis-redir](https://github.com/vetis-server/vetis-redir) — Redirection hooks for forwarding requests to configured destinations.
 - [vetis-rev-proxy](https://github.com/vetis-server/vetis-rev-proxy) — Reverse proxy capabilities for Vetis applications.
 - [vetis-rewrite](https://github.com/vetis-server/vetis-rewrite) — URL rewrite hooks for adapting routing and request paths.
 - [vetis-rhai](https://github.com/vetis-server/vetis-rhai) — Rhai scripting integration for extensibility.
@@ -52,7 +54,7 @@ Vetis is built for developers who want:
 
 1. Review the core server in [vetis](https://github.com/vetis-server/vetis).
 2. Pick the runtime adapter that matches your stack: [vetis-tokio](https://github.com/vetis-server/vetis-tokio), [vetis-compio](https://github.com/vetis-server/vetis-compio), [vetis-smol](https://github.com/vetis-server/vetis-smol), or [vetis-glommio](https://github.com/vetis-server/vetis-glommio).
-3. Add the feature modules you need, such as [vetis-static](https://github.com/vetis-server/vetis-static), [vetis-proxy](https://github.com/vetis-server/vetis-proxy), [vetis-dns](https://github.com/vetis-server/vetis-dns), [vetis-auth](https://github.com/vetis-server/vetis-auth), [vetis-log](https://github.com/vetis-server/vetis-log), or [vetis-otel](https://github.com/vetis-server/vetis-otel).
+3. Add the feature modules you need, such as [vetis-static](https://github.com/vetis-server/vetis-static), [vetis-proxy](https://github.com/vetis-server/vetis-proxy), [vetis-dns](https://github.com/vetis-server/vetis-dns), [vetis-cache](https://github.com/vetis-server/vetis-cache), or [vetis-redir](https://github.com/vetis-server/vetis-redir).
 4. Use [vetis-templates](https://github.com/vetis-server/vetis-templates) to start new projects with a sensible base.
 
 ## Contributing
