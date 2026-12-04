@@ -1,8 +1,8 @@
 # Vetis Server
 
-Vetis Server is a Rust-focused ecosystem for building lightweight, modular, and high-performance web services. The organization brings together a core HTTP server, runtime adapters, feature crates, and integrations that help teams build practical services with clear boundaries.
+Vetis Server is a Rust-focused ecosystem for building lightweight, modular, and high-performance web services. The organization brings together a core HTTP server, runtime adapters, feature crates, middleware, observability integrations, and tooling designed for modern Rust applications.
 
-The projects here are designed to stay small, composable, and fast without sacrificing flexibility. Whether you need a minimal request server, static file serving, proxying, WebSocket support, scripting, authentication, observability, caching, or redirection, the ecosystem provides focused modules that can be adopted independently.
+The projects here are designed to stay small, composable, and fast without sacrificing flexibility. Whether you need a minimal request server, static file serving, proxying, WebSocket support, scripting, or observability, Vetis lets you assemble only the components your project requires.
 
 ![Vetis InfoGraphic](vetis_infographic.png)
 
@@ -54,18 +54,34 @@ The projects here are designed to stay small, composable, and fast without sacri
 
 ## Why Vetis
 
+### For developers
+
 Vetis is built for developers who want:
 
 - small, explicit building blocks instead of heavyweight frameworks
 - support for multiple async runtimes without rewriting application code
 - modular feature crates that can be added when needed
 - a fast path for building web services in Rust
+- direct access to composable networking, middleware, and observability tools
+- an ecosystem designed to remain understandable and easy to extend
+
+### For companies
+
+Vetis helps engineering teams build and operate web infrastructure in Rust with a small, explicit, and modular foundation:
+
+- build lightweight, maintainable, and predictable web infrastructure in Rust
+- compose only the capabilities required for a service or platform
+- standardize development across APIs, internal services, and gateways
+- adopt multiple async runtimes without changing application-level architecture
+- reduce operational complexity through focused integrations
+- extend and customize Vetis for organization-specific requirements
+- scale the ecosystem from prototypes to production systems
 
 ## Getting started
 
 1. Review the core server in [vetis](https://github.com/vetis-server/vetis).
 2. Pick the runtime adapter that matches your stack: [vetis-tokio](https://github.com/vetis-server/vetis-tokio), [vetis-compio](https://github.com/vetis-server/vetis-compio), [vetis-smol](https://github.com/vetis-server/vetis-smol), or [vetis-glommio](https://github.com/vetis-server/vetis-glommio).
-3. Add the feature modules you need, such as [vetis-static](https://github.com/vetis-server/vetis-static), [vetis-proxy](https://github.com/vetis-server/vetis-proxy), [vetis-dns](https://github.com/vetis-server/vetis-dns), [vetis-cache](https://github.com/vetis-server/vetis-cache), or [vetis-redir](https://github.com/vetis-server/vetis-redir).
+3. Add the feature modules you need, such as [vetis-static](https://github.com/vetis-server/vetis-static), [vetis-proxy](https://github.com/vetis-server/vetis-proxy), [vetis-dns](https://github.com/vetis-server/vetis-dns), [vetis-auth](https://github.com/vetis-server/vetis-auth), [vetis-cache](https://github.com/vetis-server/vetis-cache), [vetis-log](https://github.com/vetis-server/vetis-log), or [vetis-otel](https://github.com/vetis-server/vetis-otel).
 4. Use [vetis-templates](https://github.com/vetis-server/vetis-templates) to start new projects with a sensible base.
 
 ## Contributing
