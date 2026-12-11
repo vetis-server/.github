@@ -23,12 +23,12 @@ The projects here are designed to stay small, composable, and fast without sacri
 ## Networking
 
 - [vetis-dns](https://github.com/vetis-server/vetis-dns) — DNS and host-resolution hooks for routing, upstream discovery, and network integration.
+- [vetis-fcgi](https://github.com/vetis-server/vetis-fcgi) — FastCGI support for Vetis applications.
 - [vetis-proxy](https://github.com/vetis-server/vetis-proxy) — HTTP proxy support for forwarding requests to upstream services.
 - [vetis-rev-proxy](https://github.com/vetis-server/vetis-rev-proxy) — Reverse proxy capabilities for Vetis applications.
+- [vetis-wasm](https://github.com/vetis-server/vetis-wasm) — WASM/WASI support for deploying Vetis applications in portable runtimes.
 - [vetis-ws](https://github.com/vetis-server/vetis-ws) — WebSocket support for interactive client-server communication.
 - [vetis-wt](https://github.com/vetis-server/vetis-wt) — WebTransport support for modern transport-level features.
-- [vetis-fcgi](https://github.com/vetis-server/vetis-fcgi) — FastCGI support for Vetis applications.
-- [vetis-wasm](https://github.com/vetis-server/vetis-wasm) — WASM/WASI support for deploying Vetis applications in portable runtimes.
 
 ## Middleware
 
