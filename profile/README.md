@@ -27,6 +27,8 @@ The projects here are designed to stay small, composable, and fast without sacri
 - [vetis-rev-proxy](https://github.com/vetis-server/vetis-rev-proxy) — Reverse proxy capabilities for Vetis applications.
 - [vetis-ws](https://github.com/vetis-server/vetis-ws) — WebSocket support for interactive client-server communication.
 - [vetis-wt](https://github.com/vetis-server/vetis-wt) — WebTransport support for modern transport-level features.
+- [vetis-fcgi](https://github.com/vetis-server/vetis-fcgi) — FastCGI support for Vetis applications.
+- [vetis-wasm](https://github.com/vetis-server/vetis-wasm) — WASM/WASI support for deploying Vetis applications in portable runtimes.
 
 ## Middleware
 
@@ -46,7 +48,9 @@ The projects here are designed to stay small, composable, and fast without sacri
 
 ## Language integrations
 
+- [vetis-asgi](https://github.com/vetis-server/vetis-asgi) — ASGI application support for integrating Python asynchronous web applications.
 - [vetis-rhai](https://github.com/vetis-server/vetis-rhai) — Rhai scripting integration for extensibility.
+- [vetis-wsgi](https://github.com/vetis-server/vetis-wsgi) — WSGI application support for integrating Python web applications.
 
 ## Additional projects
 
