@@ -96,6 +96,8 @@ This organization is open to contributions across the ecosystem. If you want to 
 - work from a feature branch
 - submit a pull request with a clear explanation and any relevant tests
 
-## Organization
+## Roadmap
 
-- [.github](https://github.com/vetis-server/.github) — GitHub configuration and organization-level community files
+Vetis roadmap is divided into 5 phases as detailed in the image below:
+
+![Vetis Roadmap](vetis_roadmap.png)
